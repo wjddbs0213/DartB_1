@@ -259,7 +259,7 @@ drop 메서드에서 행의 인덱스를 지정하여 삭제
 ![image](../image/38.png)
 ![image](../image/39.png)
 ![image](../image/40.png)
-![image](../image/41.png)
+API 인증 예시에는 발급받은 키를 사용하고, 키가 보이는 실행 화면은 학습 문서에 첨부하지 않습니다.
 
 
 <br>
